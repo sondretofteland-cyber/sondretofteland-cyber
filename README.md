@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there!👋 My name is Sondre 🐕🐕
+I'm from Norway and currently a first-year software engineering student.
+Interested in coding and using this opportunity to work on my skills in Python and Java!
 
 <!--
 **sondretofteland-cyber/sondretofteland-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
